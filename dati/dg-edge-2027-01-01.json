@@ -1,0 +1,620 @@
+{
+  "readAtEuropeMalta": "2027-01-01T16:47:13+01:00",
+  "source": "DG EDGE pagine pubbliche + API pubblica frontend, sola lettura, niente login",
+  "apiCalls": 39,
+  "profiles": {
+    "andrea": {
+      "onlineId": "As-uccio9",
+      "nickname": "Uccio",
+      "countryCode": "MT",
+      "countryName": "Malta",
+      "DR": "B",
+      "SR": "S",
+      "globalPosition": 32325,
+      "countryPosition": 34,
+      "lastUpdate": "2027-01-01 10:30:06",
+      "score": "85.9550",
+      "racesDone": 39
+    },
+    "davide": {
+      "onlineId": "DandiMT",
+      "nickname": "DandiMT",
+      "countryCode": "IT",
+      "countryName": "Italy",
+      "DR": "D",
+      "SR": "S",
+      "globalPosition": "~140k",
+      "countryPosition": 9638,
+      "lastUpdate": "2027-01-01 16:10:07",
+      "score": "75.5500",
+      "racesDone": 33
+    }
+  },
+  "events": [
+    {
+      "id": 733,
+      "type": "DAILY",
+      "dailyType": "A",
+      "week": 1,
+      "year": 2027,
+      "from": "2027-01-04 08:00:00",
+      "to": "2027-01-11 07:59:59",
+      "active": false,
+      "ended": false,
+      "future": true,
+      "track": "Special Stage Route X",
+      "carType": null,
+      "car": null,
+      "tyres": "SS",
+      "laps": null,
+      "leadTimeMs": null,
+      "leadTime": null,
+      "playersCount": null,
+      "lastUpdate": "2026-12-24 09:28:30",
+      "url": "https://www.dg-edge.com/events/dailies/week-1-2027-race-a-special-stage-route-x/733",
+      "players": {
+        "andrea": null,
+        "davide": null
+      }
+    },
+    {
+      "id": 734,
+      "type": "DAILY",
+      "dailyType": "B",
+      "week": 1,
+      "year": 2027,
+      "from": "2027-01-04 08:00:00",
+      "to": "2027-01-11 07:59:59",
+      "active": false,
+      "ended": false,
+      "future": true,
+      "track": "Grand Valley",
+      "carType": null,
+      "car": null,
+      "tyres": "RH",
+      "laps": null,
+      "leadTimeMs": null,
+      "leadTime": null,
+      "playersCount": null,
+      "lastUpdate": "2026-12-24 09:28:57",
+      "url": "https://www.dg-edge.com/events/dailies/week-1-2027-race-b-grand-valley-highway-1-reverse/734",
+      "players": {
+        "andrea": null,
+        "davide": null
+      }
+    },
+    {
+      "id": 735,
+      "type": "DAILY",
+      "dailyType": "C",
+      "week": 1,
+      "year": 2027,
+      "from": "2027-01-04 08:00:00",
+      "to": "2027-01-11 07:59:59",
+      "active": false,
+      "ended": false,
+      "future": true,
+      "track": "Circuit de Spa-Francorchamps",
+      "carType": null,
+      "car": null,
+      "tyres": "RM, IM, W",
+      "laps": null,
+      "leadTimeMs": null,
+      "leadTime": null,
+      "playersCount": null,
+      "lastUpdate": "2026-12-24 09:29:18",
+      "url": "https://www.dg-edge.com/events/dailies/week-1-2027-race-c-circuit-de-spa-francorchamps/735",
+      "players": {
+        "andrea": null,
+        "davide": null
+      }
+    },
+    {
+      "id": 736,
+      "type": "TT",
+      "dailyType": null,
+      "week": null,
+      "year": null,
+      "from": "2026-12-31 08:00:00",
+      "to": "2027-01-14 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "Autodromo Nazionale Monza",
+      "carType": "GR.4",
+      "car": null,
+      "tyres": "RH",
+      "laps": null,
+      "leadTimeMs": 120069,
+      "leadTime": "2:00.069",
+      "playersCount": 42641,
+      "lastUpdate": "2027-01-01 16:10:07",
+      "url": "https://www.dg-edge.com/events/time-trials/gr-4-autodromo-nazionale-monza/736",
+      "leader": {
+        "name": "YT_Calster25",
+        "country": "GB",
+        "time": "02:00.069",
+        "car": "Lamborghini Huracán Gr.4"
+      },
+      "players": {
+        "andrea": {
+          "time": "02:01.578",
+          "timeMs": 121578,
+          "worldPosition": 330,
+          "countryPosition": 1,
+          "car": "Lamborghini Huracán Gr.4",
+          "deltaLeader": "+01.509",
+          "deltaLeaderPercShown": 1.26,
+          "timestamp": "2027-01-01 09:09:28",
+          "freshness": 6,
+          "gapToLeaderPercCalc": 1.26,
+          "hypotheticalIT": {
+            "position": 27,
+            "country": "IT",
+            "tie": true,
+            "exact": true
+          }
+        },
+        "davide": {
+          "time": "02:02.815",
+          "timeMs": 122815,
+          "worldPosition": 2910,
+          "countryPosition": 271,
+          "car": "Lamborghini Huracán Gr.4",
+          "deltaLeader": "+02.746",
+          "deltaLeaderPercShown": 2.29,
+          "timestamp": "2027-01-01 15:41:01",
+          "freshness": 6,
+          "gapToLeaderPercCalc": 2.29,
+          "hypotheticalMT": {
+            "position": 4,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      },
+      "headToHead": {
+        "ahead": "andrea",
+        "gapSeconds": 1.237,
+        "gapPerc": 1.02
+      }
+    },
+    {
+      "id": 729,
+      "type": "DAILY",
+      "dailyType": "A",
+      "week": 53,
+      "year": 2026,
+      "from": "2026-12-28 08:00:00",
+      "to": "2027-01-04 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "Mount Panorama Circuit",
+      "carType": "GR.4",
+      "car": null,
+      "tyres": "RM",
+      "laps": 4,
+      "leadTimeMs": 133302,
+      "leadTime": "2:13.302",
+      "playersCount": 29627,
+      "lastUpdate": "2027-01-01 16:30:07",
+      "url": "https://www.dg-edge.com/events/dailies/week-53-2026-race-a-mount-panorama-circuit/729",
+      "leader": {
+        "name": "N. Dubai",
+        "country": "FR",
+        "time": "02:13.302",
+        "car": "Mazda Atenza Gr.4"
+      },
+      "players": {
+        "andrea": {
+          "time": "02:17.139",
+          "timeMs": 137139,
+          "worldPosition": 2876,
+          "countryPosition": 2,
+          "car": "Nissan GT-R Gr.4",
+          "deltaLeader": "+03.837",
+          "deltaLeaderPercShown": 2.88,
+          "timestamp": "2026-12-31 14:56:43",
+          "freshness": 24,
+          "gapToLeaderPercCalc": 2.88,
+          "hypotheticalIT": {
+            "position": 148,
+            "country": "IT",
+            "tie": false,
+            "exact": true
+          }
+        },
+        "davide": {
+          "time": "02:17.449",
+          "timeMs": 137449,
+          "worldPosition": 3603,
+          "countryPosition": 178,
+          "car": "Nissan GT-R Gr.4",
+          "deltaLeader": "+04.147",
+          "deltaLeaderPercShown": 3.11,
+          "timestamp": "2026-12-31 16:08:59",
+          "freshness": 48,
+          "gapToLeaderPercCalc": 3.11,
+          "hypotheticalMT": {
+            "position": 3,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      },
+      "headToHead": {
+        "ahead": "andrea",
+        "gapSeconds": 0.31,
+        "gapPerc": 0.23
+      }
+    },
+    {
+      "id": 730,
+      "type": "DAILY",
+      "dailyType": "B",
+      "week": 53,
+      "year": 2026,
+      "from": "2026-12-28 08:00:00",
+      "to": "2027-01-04 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "WeatherTech Raceway Laguna Seca",
+      "carType": "GR.3",
+      "car": null,
+      "tyres": "RM",
+      "laps": 6,
+      "leadTimeMs": 80284,
+      "leadTime": "1:20.284",
+      "playersCount": 43350,
+      "lastUpdate": "2027-01-01 16:40:06",
+      "url": "https://www.dg-edge.com/events/dailies/week-53-2026-race-b-weathertech-raceway-laguna-seca/730",
+      "leader": {
+        "name": "Celso Filho",
+        "country": "BR",
+        "time": "01:20.284",
+        "car": "HRC Prelude Gr.3"
+      },
+      "players": {
+        "andrea": {
+          "time": "01:24.123",
+          "timeMs": 84123,
+          "worldPosition": 13147,
+          "countryPosition": 12,
+          "car": "Volkswagen Beetle Gr.3",
+          "deltaLeader": "+03.789",
+          "deltaLeaderPercShown": 4.72,
+          "timestamp": "2026-12-30 15:09:00",
+          "freshness": 48,
+          "gapToLeaderPercCalc": 4.78,
+          "hypotheticalIT": {
+            "position": 957,
+            "country": "IT",
+            "tie": true,
+            "exact": true
+          }
+        },
+        "davide": {
+          "time": "01:23.341",
+          "timeMs": 83341,
+          "worldPosition": 7377,
+          "countryPosition": 525,
+          "car": "Volkswagen Beetle Gr.3",
+          "deltaLeader": "+03.057",
+          "deltaLeaderPercShown": 3.81,
+          "timestamp": "2026-12-31 00:46:32",
+          "freshness": 48,
+          "gapToLeaderPercCalc": 3.81,
+          "hypotheticalMT": {
+            "position": 8,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      },
+      "headToHead": {
+        "ahead": "davide",
+        "gapSeconds": 0.782,
+        "gapPerc": 0.94
+      }
+    },
+    {
+      "id": 731,
+      "type": "DAILY",
+      "dailyType": "C",
+      "week": 53,
+      "year": 2026,
+      "from": "2026-12-28 08:00:00",
+      "to": "2027-01-04 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "Dragon Trail",
+      "carType": "GR.2",
+      "car": null,
+      "tyres": "RH, RM",
+      "laps": 14,
+      "leadTimeMs": 84829,
+      "leadTime": "1:24.829",
+      "playersCount": 36515,
+      "lastUpdate": "2027-01-01 15:50:05",
+      "url": "https://www.dg-edge.com/events/dailies/week-53-2026-race-c-dragon-trail-seaside/731",
+      "leader": {
+        "name": "S.Spallanzani",
+        "country": "IT",
+        "time": "01:24.829",
+        "car": "Nissan GT-R NISMO GT500 '16"
+      },
+      "players": {
+        "andrea": {
+          "time": "01:34.998",
+          "timeMs": 94998,
+          "worldPosition": 33365,
+          "countryPosition": 16,
+          "car": "Nissan GT-R GT500 '08",
+          "deltaLeader": "+10.169",
+          "deltaLeaderPercShown": 11.99,
+          "timestamp": "2026-12-31 11:26:21",
+          "freshness": 24,
+          "gapToLeaderPercCalc": 11.99,
+          "hypotheticalIT": {
+            "position": 2318,
+            "country": "IT",
+            "tie": false,
+            "exact": true
+          }
+        },
+        "davide": null
+      }
+    },
+    {
+      "id": 732,
+      "type": "TT",
+      "dailyType": null,
+      "week": null,
+      "year": null,
+      "from": "2026-12-24 08:00:00",
+      "to": "2027-01-07 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "Circuit Gilles-Villeneuve",
+      "carType": null,
+      "car": "McLaren MP4-12C '10",
+      "tyres": "SM",
+      "laps": null,
+      "leadTimeMs": 98548,
+      "leadTime": "1:38.548",
+      "playersCount": 103141,
+      "lastUpdate": "2027-01-01 16:00:12",
+      "url": "https://www.dg-edge.com/events/time-trials/mclaren-mp4-12c-10-circuit-gilles-villeneuve/732",
+      "leader": {
+        "name": "P. Takács",
+        "country": "HU",
+        "time": "01:38.548",
+        "car": "McLaren MP4-12C '10"
+      },
+      "players": {
+        "andrea": {
+          "time": "01:42.479",
+          "timeMs": 102479,
+          "worldPosition": 8120,
+          "countryPosition": 9,
+          "car": "McLaren MP4-12C '10",
+          "deltaLeader": "+03.931",
+          "deltaLeaderPercShown": 3.99,
+          "timestamp": "2026-12-24 09:54:31",
+          "freshness": 6,
+          "gapToLeaderPercCalc": 3.99,
+          "hypotheticalIT": {
+            "position": 623,
+            "country": "IT",
+            "tie": false,
+            "exact": true
+          }
+        },
+        "davide": {
+          "time": "01:43.209",
+          "timeMs": 103209,
+          "worldPosition": 16143,
+          "countryPosition": 1212,
+          "car": "McLaren MP4-12C '10",
+          "deltaLeader": "+04.661",
+          "deltaLeaderPercShown": 4.73,
+          "timestamp": "2026-12-29 23:07:07",
+          "freshness": 6,
+          "gapToLeaderPercCalc": 4.73,
+          "hypotheticalMT": {
+            "position": 12,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      },
+      "headToHead": {
+        "ahead": "andrea",
+        "gapSeconds": 0.73,
+        "gapPerc": 0.71
+      }
+    },
+    {
+      "id": 728,
+      "type": "TT",
+      "dailyType": null,
+      "week": null,
+      "year": null,
+      "from": "2026-12-23 08:00:00",
+      "to": "2027-01-06 07:59:59",
+      "active": true,
+      "ended": false,
+      "future": false,
+      "track": "24 Heures du Mans Racing Circuit",
+      "carType": "GR.1",
+      "car": null,
+      "tyres": "RM",
+      "laps": null,
+      "leadTimeMs": 206645,
+      "leadTime": "3:26.645",
+      "playersCount": 139149,
+      "lastUpdate": "2027-01-01 16:20:07",
+      "url": "https://www.dg-edge.com/events/time-trials/gr-1-24-heures-du-mans-racing-circuit/728",
+      "leader": {
+        "name": "VQS_Iceman",
+        "country": "DE",
+        "time": "03:26.645",
+        "car": "Ferrari 499P '23"
+      },
+      "players": {
+        "andrea": null,
+        "davide": {
+          "time": "03:37.873",
+          "timeMs": 217873,
+          "worldPosition": 31096,
+          "countryPosition": 2333,
+          "car": "Ferrari 499P '23",
+          "deltaLeader": "+11.228",
+          "deltaLeaderPercShown": 5.43,
+          "timestamp": "2026-12-31 01:48:43",
+          "freshness": 48,
+          "gapToLeaderPercCalc": 5.43,
+          "hypotheticalMT": {
+            "position": 17,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      }
+    },
+    {
+      "id": 724,
+      "type": "TT",
+      "dailyType": null,
+      "week": null,
+      "year": null,
+      "from": "2026-12-17 08:00:00",
+      "to": "2026-12-31 07:59:59",
+      "active": false,
+      "ended": true,
+      "future": false,
+      "track": "Autodrome Lago Maggiore",
+      "carType": null,
+      "car": "Nissan GT-R GT500 '99",
+      "tyres": "RH",
+      "laps": null,
+      "leadTimeMs": 117689,
+      "leadTime": "1:57.689",
+      "playersCount": 168852,
+      "lastUpdate": "2026-12-31 10:20:07",
+      "url": "https://www.dg-edge.com/events/time-trials/nissan-gt-r-gt500-99-autodrome-lago-maggiore-full-course/724",
+      "leader": {
+        "name": "Benno3003",
+        "country": "AU",
+        "time": "01:57.689",
+        "car": "Nissan GT-R GT500 '99"
+      },
+      "players": {
+        "andrea": {
+          "time": "01:59.972",
+          "timeMs": 119972,
+          "worldPosition": 2616,
+          "countryPosition": 5,
+          "car": "Nissan GT-R GT500 '99",
+          "deltaLeader": "+02.283",
+          "deltaLeaderPercShown": 1.94,
+          "timestamp": "2026-12-22 09:08:41",
+          "freshness": null,
+          "gapToLeaderPercCalc": 1.94,
+          "hypotheticalIT": {
+            "position": 203,
+            "country": "IT",
+            "tie": false,
+            "exact": true
+          }
+        },
+        "davide": {
+          "time": "01:59.726",
+          "timeMs": 119726,
+          "worldPosition": 1600,
+          "countryPosition": 136,
+          "car": "Nissan GT-R GT500 '99",
+          "deltaLeader": "+02.037",
+          "deltaLeaderPercShown": 1.73,
+          "timestamp": "2026-12-22 17:21:25",
+          "freshness": null,
+          "gapToLeaderPercCalc": 1.73,
+          "hypotheticalMT": {
+            "position": 3,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      },
+      "headToHead": {
+        "ahead": "davide",
+        "gapSeconds": 0.246,
+        "gapPerc": 0.21
+      }
+    },
+    {
+      "id": 723,
+      "type": "TT",
+      "dailyType": null,
+      "week": null,
+      "year": null,
+      "from": "2026-12-15 08:00:00",
+      "to": "2026-12-30 07:59:59",
+      "active": false,
+      "ended": true,
+      "future": false,
+      "track": "Nürburgring",
+      "carType": null,
+      "car": "Porsche 911 GT3 RS (992) '22",
+      "tyres": "SM",
+      "laps": null,
+      "leadTimeMs": 409181,
+      "leadTime": "6:49.181",
+      "playersCount": 98738,
+      "lastUpdate": "2026-12-31 21:30:07",
+      "url": "https://www.dg-edge.com/events/time-trials/porsche-911-gt3-rs-992-22-nurburgring-nordschleife/723",
+      "leader": {
+        "name": "J. Balding",
+        "country": "GB",
+        "time": "06:49.181",
+        "car": "Porsche 911 GT3 RS (992) '22"
+      },
+      "players": {
+        "andrea": null,
+        "davide": {
+          "time": "07:30.558",
+          "timeMs": 450558,
+          "worldPosition": 70464,
+          "countryPosition": 3683,
+          "car": "Porsche 911 GT3 RS (992) '22",
+          "deltaLeader": "+41.377",
+          "deltaLeaderPercShown": 10.11,
+          "timestamp": "2026-12-21 00:32:21",
+          "freshness": null,
+          "gapToLeaderPercCalc": 10.11,
+          "hypotheticalMT": {
+            "position": 24,
+            "country": "MT",
+            "tie": false,
+            "exact": true
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Tempi/posizioni da playerResult DG EDGE: possono essere indietro rispetto a classifica evento e ufficiale Gran Turismo.",
+    "Per Time Trial chiusi/in scadenza l'ufficiale gran-turismo.com vince: controllo separato obbligatorio prima di pubblicare.",
+    "Ipotetica altra nazione conteggiata esattamente da classifica paese DG EDGE; exact=false se oltre limite pagine."
+  ]
+}
