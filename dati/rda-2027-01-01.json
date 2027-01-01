@@ -1,0 +1,222 @@
+{
+  "fonte": "https://rdaracemanager.github.io/rda-race-manager/data.js?v=449",
+  "sha256": "cd48e0a2d5ca143ee6a6c49176bb3aa47afc6b9528a198a31941bd9a444caf00",
+  "last_modified": "Thu, 31 Dec 2026 09:41:25 GMT",
+  "meta": {
+    "hasOfficialResults": true,
+    "officialRounds": 8,
+    "publishedDrivers": 81,
+    "rankingSeason": 2027,
+    "rankingName": "RANKING RDA 2027",
+    "quarterBonusPolicy": {
+      "start": "2026-11-01",
+      "points": 150,
+      "minRacesPerChampionship": 3,
+      "periods": "nov-gen, feb-apr, mag-lug, ago-ott",
+      "awardedAfterQuarter": true,
+      "gt7PenaltiesExcluded": true
+    },
+    "rankingEvolutionPolicy": {
+      "season": 2027,
+      "start": "2026-11-01",
+      "reconstructedFromOfficialResults": true,
+      "deltaBasis": "ultima gara personale o bonus accreditato"
+    }
+  },
+  "ultima_gara": {
+    "eventId": 150,
+    "date": "30.12.2026",
+    "isoDate": "2026-12-30",
+    "title": "RDA Torneo di Natale",
+    "championship": "RDA Torneo di Natale",
+    "master": 500,
+    "gara": 8,
+    "track": "Eiger Nordwand",
+    "championshipClosed": false
+  },
+  "piloti": {
+    "As-uccio9": {
+      "ultima_gara": {
+        "posizione": 6,
+        "totale": 51,
+        "record": {
+          "pos": 6,
+          "name": "As-uccio9",
+          "car": "Viper Gr.4",
+          "carId": 270,
+          "session": "21:00",
+          "time": "27:26.602",
+          "status": "FINITO",
+          "points": 36.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 180.0
+        }
+      },
+      "campionato": {
+        "posizione": 16,
+        "totale": 87,
+        "record": {
+          "pos": 16,
+          "name": "As-uccio9",
+          "pts": 110
+        }
+      },
+      "ranking": {
+        "posizione": 47,
+        "totale": 81,
+        "record": {
+          "pos": 47,
+          "name": "As-uccio9",
+          "elo": 137.5,
+          "ranking": 137.5,
+          "championships": 1,
+          "races": 4,
+          "quarterBonus": 0,
+          "rankingBase": 137.5,
+          "delta": 14.17
+        }
+      },
+      "driver": {
+        "posizione": 47,
+        "totale": 269,
+        "record": {
+          "name": "As-uccio9",
+          "races": 4,
+          "wins": 0,
+          "podiums": 0,
+          "elo": 137.5,
+          "ranking": 137.5,
+          "driver_id": 268,
+          "psn": "",
+          "nicknameSecondary": "",
+          "nicknameRacing": "",
+          "titles": [],
+          "championshipPodiums": [],
+          "rdaLicencePoints": 10,
+          "rdaPenaltyCount": 0,
+          "rdaWarnings": [],
+          "rdaWarningCount": 0,
+          "rdaJollyYear": 2027,
+          "rdaJollyActive": false,
+          "rdaJollyAvailable": false,
+          "rdaJollyUsedAt": null,
+          "quarterBonus": 0,
+          "rankingBase": 137.5,
+          "pilotCard": {
+            "enabled": true,
+            "number": "9",
+            "style": "chrome",
+            "color": "#808000",
+            "avatar": "assets/pilot-cards/7ec1dfd8e5749e6ebeaea59a4033bd05f4e90217f45a456bab0d1934c672f14b.webp",
+            "schema": 1
+          }
+        }
+      }
+    },
+    "DandiMT": {
+      "ultima_gara": null,
+      "campionato": {
+        "posizione": 72,
+        "totale": 87,
+        "record": {
+          "pos": 72,
+          "name": "DandiMT",
+          "pts": 0
+        }
+      },
+      "ranking": null,
+      "driver": {
+        "posizione": 125,
+        "totale": 269,
+        "record": {
+          "name": "DandiMT",
+          "races": 1,
+          "wins": 0,
+          "podiums": 0,
+          "elo": 0,
+          "ranking": 0,
+          "driver_id": 271,
+          "psn": "",
+          "nicknameSecondary": "",
+          "nicknameRacing": "",
+          "titles": [],
+          "championshipPodiums": [],
+          "rdaLicencePoints": 10,
+          "rdaPenaltyCount": 0,
+          "rdaWarnings": [],
+          "rdaWarningCount": 0,
+          "rdaJollyYear": 2027,
+          "rdaJollyActive": false,
+          "rdaJollyAvailable": false,
+          "rdaJollyUsedAt": null
+        }
+      }
+    }
+  },
+  "prossime_gare": [
+    {
+      "eventId": "future-17-2027-01-02-85",
+      "isoDate": "2027-01-02",
+      "day": 2,
+      "month": 1,
+      "year": 2027,
+      "date": "02.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Mount Panorama Motor Racing Circuit",
+      "regulation": {
+        "championshipId": 17,
+        "label": "Regolamento ufficiale",
+        "file": "regolamenti/regolamento-rda-torneo-di-natale.pdf"
+      }
+    },
+    {
+      "eventId": "future-17-2027-01-03-86",
+      "isoDate": "2027-01-03",
+      "day": 3,
+      "month": 1,
+      "year": 2027,
+      "date": "03.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Tsukuba Circuit",
+      "regulation": {
+        "championshipId": 17,
+        "label": "Regolamento ufficiale",
+        "file": "regolamenti/regolamento-rda-torneo-di-natale.pdf"
+      }
+    },
+    {
+      "eventId": "future-17-2027-01-04-87",
+      "isoDate": "2027-01-04",
+      "day": 4,
+      "month": 1,
+      "year": 2027,
+      "date": "04.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Northern Isle Speedway",
+      "regulation": {
+        "championshipId": 17,
+        "label": "Regolamento ufficiale",
+        "file": "regolamenti/regolamento-rda-torneo-di-natale.pdf"
+      }
+    }
+  ]
+}
